@@ -4,8 +4,7 @@ A small interactive tool that builds a CSS linear-gradient from two colours you
 pick, updates the page background live, and shows the exact CSS so you can copy it.
 Built while learning JavaScript and the DOM.
 
-<!-- Add a screenshot or GIF here -->
-<!-- ![Generator](screenshot.png) -->
+![Generator](https://github.com/Entrepesh95/background-generator/blob/main/generator.png)
 
 ## What it does
 - Two colour pickers for the start and end colours
